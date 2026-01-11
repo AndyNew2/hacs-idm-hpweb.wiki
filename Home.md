@@ -8,8 +8,7 @@ With this integration you will have it...
 
 
 A defrost procedure in more detail, here see:
-<img width="1449" height="1025" alt="grafik" src="https://github.com/user-attachments/assets/42ad7810-8a64-470e-8f24-fd96ce1f590d" />
-
+<img width="1092" height="1026" alt="grafik" src="https://github.com/user-attachments/assets/2250866b-6c60-46d6-b29b-e21c91aef704" />
 
 
 
