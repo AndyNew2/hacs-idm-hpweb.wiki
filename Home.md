@@ -4,8 +4,14 @@ Wanting such a detailed view of iDM internal parameters:
 
 <img width="1193" height="928" alt="grafik" src="https://github.com/user-attachments/assets/8efa7169-d1c7-4ca9-84ca-97ac81f12910" />
 
-
 With this integration you will have it...
+
+
+A defrost procedure in more detail, here see:
+
+<img width="1477" height="1029" alt="grafik" src="https://github.com/user-attachments/assets/56e94950-5add-44c6-9ebc-1cbaea48f115" />
+
+
 
 
 ## Statistics ##
