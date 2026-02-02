@@ -22,3 +22,13 @@ Make this 5 steps dependent via Home Assistent automations, to whatever you pref
 
 **`Note:`**
 Unfortunately you have to set the desired target temperature and the waiting days everything you activate the anti-legionella function, because idm discards all values, when setting the function to off.
+
+A few pictures how to setup the service in Home Assistant:
+
+<img width="1217" height="454" alt="grafik" src="https://github.com/user-attachments/assets/b05cf235-3770-4c2d-9ad6-79cd0318c9d2" />
+
+
+<img width="1228" height="349" alt="grafik" src="https://github.com/user-attachments/assets/f9956d51-8f6b-4dbd-ac0d-34dfd1f81272" />
+
+
+<img width="1229" height="416" alt="grafik" src="https://github.com/user-attachments/assets/e1877afe-54f5-4070-9fa6-76ad1cc14c63" />
