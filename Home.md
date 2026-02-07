@@ -7,7 +7,7 @@ Wanting such a detailed view of iDM internal parameters:
 With this integration you will have it...
 
 
-A defrost procedure in more detail, here see:
+A defrost procedure in more detail, see below:
 <img width="1092" height="1026" alt="grafik" src="https://github.com/user-attachments/assets/2250866b-6c60-46d6-b29b-e21c91aef704" />
 
 
