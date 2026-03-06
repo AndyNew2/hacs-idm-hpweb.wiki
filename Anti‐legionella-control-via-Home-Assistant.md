@@ -15,14 +15,17 @@ Whenever you want to have an anti-legionelly treatment, you
 1. Activate the function via "set_hot_water_legionella_fct" and set it to "second_heat" instead of "off"
 2. Set the desired target temperature via "set_hot_water_legionella_temp"
 3. Set waiting days to 0 via "set_hot_water_legionella_days" by using value 0. This would ensure the next hot water generation will do the treatment
-4. Activate the hot water generation or just wait, when you have a fixed hot water generation schedule
+4. Activate the hot water generation or just wait, when you have a fixed hot water generation schedule.
+   Trials showed this works only on standard hot water generation schedule. A hot water generation once triggered do not 
+   activate anti-legionella function.
 5. Deactivate the function via "set_hot_water_legionella_fct" by setting it to "off"
 
 Make this 5 steps dependent via Home Assistent automations, to whatever you prefer to make it dependent on...
 This integration now provides you with all needed service function to control the described steps...
 
 **`Note:`**
-Unfortunately you have to set the desired target temperature and the waiting days everything you activate the anti-legionella function, because idm discards all values, when setting the function to off.
+Unfortunately you have to set the desired target temperature and the waiting days everytime you activate the anti-legionella function, because idm discards all values, when setting the function to off.
+Alternatively you can simply use the **boost hot water** function. No real difference seen on actual hot water generation, but happy to receive more information via discussions ;-)
 
 A few pictures how to setup the service in Home Assistant:
 
